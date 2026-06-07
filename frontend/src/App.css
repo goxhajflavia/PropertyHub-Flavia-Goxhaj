@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8f7f3;
+  color: #111;
+}
+
+a {
+  text-decoration: none;
+}
+
+.luxury-navbar {
+  background: #050505;
+  border-bottom: 2px solid #d4af37;
+}
+
+.gold-text {
+  color: #d4af37 !important;
+}
+
+.luxury-btn {
+  background: transparent !important;
+  color: #d4af37 !important;
+  border: 1px solid #d4af37 !important;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.luxury-btn:hover {
+  background: #d4af37 !important;
+  color: #000 !important;
+}
+
+.luxury-card {
+  background: white;
+  border: 1px solid #d4af37;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.luxury-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.35);
+}
+
+.luxury-btn {
+  width: 100%;
+  background: #D4AF37;
+  color: #000;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.luxury-btn:hover {
+  background: #f1c84b;
+  transform: translateY(-2px);
+}
